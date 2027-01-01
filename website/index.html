@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VAMPIRE — Modular Cinematic VFX Suite for EffectCraft</title>
+  <meta name="description" content="54 original visual effects, WebGL2 HDR GPU and deterministic WebAssembly CPU parity, 10 editable EffectCraft presets, dockable ScriptUI panel, and external effect helper." />
+  <meta property="og:title" content="VAMPIRE — Modular Cinematic VFX Suite for EffectCraft" />
+  <meta property="og:description" content="54 original visual effects across 6 categories, built in Rust and WebGL2 GLSL for EffectCraft 0.27.0+." />
+  <meta property="og:image" content="https://sxgor7.github.io/VAMPIRE/assets/branding/social-preview.png" />
+  <meta property="og:url" content="https://sxgor7.github.io/VAMPIRE/" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0d0f15" />
+  <link rel="icon" type="image/png" href="./assets/branding/vampire-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Background Ambient Lighting -->
+  <div class="ambient-glow ambient-crimson" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-violet" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#top" aria-label="VAMPIRE Home">
+        <img src="./assets/branding/vampire-icon.png" alt="VAMPIRE Icon" width="32" height="32" />
+        <span class="nav-wordmark">VAMPIRE</span>
+        <span class="nav-version">v0.1.0</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#features">Features</a>
+        <a href="#effects">Effects</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#specs">Specs</a>
+        <a href="#install">Install</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#downloads" class="nav-cta">Download</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="./assets/branding/github-banner.png" alt="" />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>v0.1.0 Initial Pre-Release · EffectCraft 0.27.0+</span>
+        </div>
+
+        <img class="hero-logo" src="./assets/branding/vampire-logo.svg" alt="VAMPIRE Modular VFX Suite" />
+
+        <h1 class="hero-title">
+          Modular Cinematic <span class="text-gradient">Visual Effects</span><br />for EffectCraft
+        </h1>
+
+        <p class="hero-lead">
+          54 original effects built from a single pure-Rust core — compiled to zero-import WebAssembly plug-ins,
+          an out-of-process native helper, a dockable ScriptUI panel, and a WebGL2 HDR browser workstation.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#downloads" class="btn btn-primary">
+            <span>Download v0.1.0</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
+          </a>
+          <a href="#effects" class="btn btn-secondary">Explore 54 Effects</a>
+          <a href="https://github.com/Sxgor7/VAMPIRE" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+            <span>View on GitHub</span>
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric"><strong>54</strong><span>Original Effects</span></div>
+          <div class="metric"><strong>10</strong><span>Editable Presets</span></div>
+          <div class="metric"><strong>6</strong><span>VFX Categories</span></div>
+          <div class="metric"><strong>0</strong><span>WASM Host Imports</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Product Introduction -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Architecture</span>
+          <h2>One Shared Rust Core. Four Ways to Work.</h2>
+          <p>
+            VAMPIRE keeps the rendering algorithms separate from the presentation layer so your EffectCraft plug-ins,
+            native helper, and browser studio share the exact same deterministic imaging math.
+          </p>
+        </div>
+
+        <div class="delivery-grid">
+          <article class="card reveal">
+            <div class="card-num">01</div>
+            <h3>54 WASM Plug-ins</h3>
+            <p>Standalone <code>vampire_*.wasm</code> modules speaking EffectCraft ABI 1 &amp; 2 with zero OS, network, or filesystem imports.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-num">02</div>
+            <h3>External Effect Helper</h3>
+            <p>Out-of-process <code>effectcraft-helper-vampire.exe</code> implementing Helper Protocol v1, exposing <code>com.vampire.gpu.* [Helper]</code>.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-num">03</div>
+            <h3>ScriptUI Dock Panel</h3>
+            <p>Dockable <code>VAMPIRE.jsx</code> panel inside EffectCraft with search, category filters, editable preset stacks, and playhead keyframing.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-num">04</div>
+            <h3>VAMPIRE Studio</h3>
+            <p>Local 8-panel dark browser workstation combining WebGL2 <code>RGBA16F</code> shaders with one-click WASM CPU parity comparison.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Main Features -->
+    <section class="section section-alt" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Capabilities</span>
+          <h2>Built for Real Post-Production Pipelines</h2>
+          <p>No mock previews or placeholder controls. Every effect processes premultiplied floating-point pixels end to end.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon">◈</div>
+            <h3>Linear-Light HDR Pipeline</h3>
+            <p>Premultiplied RGBA <code>f32</code> frame buffers with sRGB↔linear conversion, soft-knee highlight extraction, and clean alpha preservation.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">⚡</div>
+            <h3>WebGL2 GPU &amp; WASM Parity</h3>
+            <p>Hardware ping-pong <code>RGBA16F</code> FBO shaders in VAMPIRE Studio paired with the exact compiled Rust WASM core for verification.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">⬡</div>
+            <h3>Zero-Import Sandbox</h3>
+            <p>Every WebAssembly plug-in and Studio CPU core compiles without external host imports for safe, deterministic execution.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">◆</div>
+            <h3>Keyframes &amp; Curves</h3>
+            <p>Per-parameter keyframe diamonds, timeline scrubbing, and Linear, Ease In/Out, Smooth Bezier, and Hold Step interpolation.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">▤</div>
+            <h3>Editable .ecpreset v4</h3>
+            <p>10 native EffectCraft Format-4 Effect Group presets that expose every underlying parameter after application.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">◎</div>
+            <h3>Clean-Room Originality</h3>
+            <p>Original shaders, filters, noise primitives, presets, and branding — dual-licensed under MIT OR Apache-2.0.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Effects Library Showcase -->
+    <section class="section" id="effects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Library</span>
+          <h2>54 Effects Across 6 Categories</h2>
+          <p>Filter by category or search by name. Every listed effect is implemented, QA-tested, and compiled to WebAssembly.</p>
+        </div>
+
+        <div class="effects-toolbar reveal">
+          <div class="filter-chips" id="effect-filters" role="tablist" aria-label="Effect Categories"></div>
+          <input type="search" id="effect-search" placeholder="Search 54 effects (e.g. glow, bokeh, glitch)..." aria-label="Search effects" />
+        </div>
+
+        <div class="effects-grid" id="effects-grid"></div>
+
+        <div class="presets-band reveal">
+          <div class="presets-head">
+            <h3>10 Editable Flagship Presets</h3>
+            <span class="mono muted">presets/ecpresets/*.ecpreset (Format 4)</span>
+          </div>
+          <div class="presets-grid" id="presets-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Actual Application Screenshots -->
+    <section class="section section-alt" id="screenshots">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">In Action</span>
+          <h2>Actual Application Captures</h2>
+          <p>Unretouched renders captured directly from VAMPIRE Studio (Chrome / Adreno X1-85) and EffectCraft 0.27.0. Click any image to inspect full size.</p>
+        </div>
+
+        <div class="screenshots-grid">
+          <figure class="shot-card shot-wide reveal" data-caption="VAMPIRE Studio — 8-panel dark workstation running Cyberpunk Neon preset in CPU WASM Parity mode with keyframe timeline.">
+            <img src="./assets/screenshots/vampire-studio-ui.png" alt="VAMPIRE Studio 8-panel dark workstation UI" loading="lazy" />
+            <figcaption>
+              <strong>VAMPIRE Studio Workstation</strong>
+              <span>8-panel UI · Split Compare · Keyframe Timeline · CPU WASM Parity</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card reveal" data-caption="EffectCraft Render Queue output with Cyberpunk Neon (.ecpreset v4), Lens Flare, Cinematic Vignette, and Flash Transition.">
+            <img src="./assets/screenshots/effectcraft-cyberpunk-neon-flare.png" alt="EffectCraft render with Cyberpunk Neon preset and Lens Flare" loading="lazy" />
+            <figcaption>
+              <strong>Cyberpunk Neon &amp; Lens Flare</strong>
+              <span>EffectCraft 0.27.0 · .ecpreset v4</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card reveal" data-caption="Out-of-process render produced by effectcraft-helper-vampire.exe running com.vampire.gpu.stylize.glitch.">
+            <img src="./assets/screenshots/effectcraft-helper-glitch.png" alt="EffectCraft External Helper Glitch render" loading="lazy" />
+            <figcaption>
+              <strong>External Helper Glitch</strong>
+              <span>effectcraft-helper-vampire.exe</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card reveal" data-caption="Cinematic Glow preset applied via VAMPIRE.jsx dockable ScriptUI panel with 1-based ExtendScript popup handling.">
+            <img src="./assets/screenshots/effectcraft-scriptui-glow.png" alt="EffectCraft ScriptUI panel Cinematic Glow render" loading="lazy" />
+            <figcaption>
+              <strong>ScriptUI Panel Preset</strong>
+              <span>VAMPIRE.jsx · Cinematic Glow</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Technical Specifications -->
+    <section class="section" id="specs">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Under the Hood</span>
+          <h2>Technical Specifications</h2>
+        </div>
+
+        <div class="specs-grid reveal">
+          <div class="spec-row"><span class="spec-k">Core Language</span><span class="spec-v mono">Rust (Edition 2024, LTO release)</span></div>
+          <div class="spec-row"><span class="spec-k">EffectCraft Plug-in ABI</span><span class="spec-v mono">WebAssembly ABI 1 &amp; ABI 2 (zero imports)</span></div>
+          <div class="spec-row"><span class="spec-k">External Helper</span><span class="spec-v mono">EffectCraft Helper Protocol v1 (stdio JSON + shared frame file)</span></div>
+          <div class="spec-row"><span class="spec-k">Pixel Format</span><span class="spec-v mono">Premultiplied RGBA f32 (HDR &gt; 1.0 preserved)</span></div>
+          <div class="spec-row"><span class="spec-k">Studio GPU Pipeline</span><span class="spec-v mono">WebGL2 GLSL ES 3.00 · EXT_color_buffer_float (RGBA16F)</span></div>
+          <div class="spec-row"><span class="spec-k">Studio CPU Fallback</span><span class="spec-v mono">vampire_studio_core.wasm (54 exact Rust kernels)</span></div>
+          <div class="spec-row"><span class="spec-k">Preset Format</span><span class="spec-v mono">EffectCraft Animation Preset v4 (.ecpreset Effect Groups)</span></div>
+          <div class="spec-row"><span class="spec-k">QA Verification</span><span class="spec-v mono">54 effects × 4 resolutions/aspects × alpha × extremes × determinism</span></div>
+          <div class="spec-row"><span class="spec-k">Automated CI</span><span class="spec-v mono">GitHub Actions (Rust + 54 WASM + Node.js validation)</span></div>
+          <div class="spec-row"><span class="spec-k">License</span><span class="spec-v mono">MIT OR Apache-2.0 (dual-licensed)</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Installation Guide -->
+    <section class="section section-alt" id="install">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Getting Started</span>
+          <h2>Installation Guide</h2>
+          <p>Install the compiled pre-release bundle directly into EffectCraft, or build everything from source.</p>
+        </div>
+
+        <div class="install-box reveal">
+          <div class="install-tabs" role="tablist">
+            <button class="tab-btn active" data-tab="bundle">Prebuilt Bundle (Windows)</button>
+            <button class="tab-btn" data-tab="source">Build from Source</button>
+            <button class="tab-btn" data-tab="studio">Launch VAMPIRE Studio</button>
+          </div>
+
+          <div class="tab-panel active" id="tab-bundle">
+            <p class="tab-note">Download <code>VAMPIRE-v0.1.0-effectcraft-plugins-win-x64-gnu.zip</code> from the <a href="https://github.com/Sxgor7/VAMPIRE/releases/tag/v0.1.0" target="_blank" rel="noopener noreferrer">v0.1.0 pre-release</a>, extract it, and copy each folder without modifying <code>prefs.json</code>:</p>
+            <div class="code-block">
+              <button class="copy-btn" data-copy="bundle-cmd">Copy</button>
+              <pre id="bundle-cmd"><code># Plug-ins (54 standalone .wasm files)
+Plug-ins\*.wasm                  → %APPDATA%\EffectCraft\Plug-ins\
+
+# External Effect Helper (optional out-of-process effects)
+helpers\effectcraft-helper-vampire.exe → %APPDATA%\EffectCraft\helpers\
+
+# Dockable ScriptUI Panel
+Scripts\ScriptUI Panels\VAMPIRE.jsx → %APPDATA%\EffectCraft\Scripts\ScriptUI Panels\
+
+# 10 Editable .ecpreset v4 files
+Presets\VAMPIRE\*.ecpreset       → Your EffectCraft presets folder</code></pre>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-source">
+            <p class="tab-note">Requires Rust (<code>stable</code> + <code>wasm32-unknown-unknown</code>) and Node.js 20+.</p>
+            <div class="code-block">
+              <button class="copy-btn" data-copy="source-cmd">Copy</button>
+              <pre id="source-cmd"><code>git clone https://github.com/Sxgor7/VAMPIRE.git
+cd VAMPIRE
+
+cargo test --workspace --release
+cargo build --release -p vampire-helper --target x86_64-pc-windows-gnu
+node tools/generate_wasm_crates.mjs
+cargo build --release -p vampire-studio-wasm --target wasm32-unknown-unknown
+
+Push-Location plugins/wasm
+cargo build --release --target wasm32-unknown-unknown
+Pop-Location
+
+node tools/generate_integrations.mjs
+.\tools\install_effectcraft.ps1</code></pre>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-studio">
+            <p class="tab-note">Runs a local loopback server at <code>http://127.0.0.1:4789</code> with both WebGL2 GPU and WASM CPU parity modes.</p>
+            <div class="code-block">
+              <button class="copy-btn" data-copy="studio-cmd">Copy</button>
+              <pre id="studio-cmd"><code># Windows helper script
+.\tools\Launch_VAMPIRE_Studio.ps1
+
+# Or cross-platform Node.js
+node studio/server.mjs</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. System Requirements -->
+    <section class="section" id="requirements">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Compatibility</span>
+          <h2>System Requirements</h2>
+        </div>
+
+        <div class="compat-grid reveal">
+          <div class="compat-card">
+            <span class="status-pill status-ok">Tested</span>
+            <h3>Windows 10 / 11</h3>
+            <p>Verified with EffectCraft <code>0.27.0</code> on x64 GNU + WASM targets and Chrome on Qualcomm Adreno X1-85 (WebGL2 D3D11).</p>
+          </div>
+          <div class="compat-card">
+            <span class="status-pill status-ci">CI Verified</span>
+            <h3>Linux (Ubuntu)</h3>
+            <p>Rust workspace compilation, 54-effect QA tests, helper build, and all 54 WASM plug-ins verified on GitHub Actions.</p>
+          </div>
+          <div class="compat-card">
+            <span class="status-pill status-pending">Untested</span>
+            <h3>macOS</h3>
+            <p>Pure Rust/WASM crates are portable, but prebuilt macOS binaries and desktop installer scripts are not yet included.</p>
+          </div>
+        </div>
+
+        <p class="req-note reveal">
+          <strong>Known Pre-Release Limitations:</strong> On the tested Chromium/Adreno X1-85 environment, <code>navigator.gpu.requestAdapter()</code> returned no WebGPU adapter, so VAMPIRE Studio uses its <strong>WebGL2 <code>RGBA16F</code> float pipeline</strong> with <code>vampire_studio_core.wasm</code> as CPU fallback. Standalone headless <code>effectcraft-cli</code> runs require <code>effect.plugins.load</code> / <code>effect.helpers.scan</code> (or <code>EFFECTCRAFT_HELPERS=1</code>).
+        </p>
+      </div>
+    </section>
+
+    <!-- 9. Development Roadmap -->
+    <section class="section section-alt" id="roadmap">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Trajectory</span>
+          <h2>Development Roadmap</h2>
+        </div>
+
+        <div class="roadmap-grid reveal">
+          <div class="roadmap-col">
+            <h3 class="rm-done">Completed in v0.1.0</h3>
+            <ul class="rm-list">
+              <li><span class="rm-check">✓</span> Research, architecture &amp; integration docs</li>
+              <li><span class="rm-check">✓</span> Pure-Rust linear HDR core engine (<code>vampire-core</code>)</li>
+              <li><span class="rm-check">✓</span> All 54 original effects across categories A–F</li>
+              <li><span class="rm-check">✓</span> 54 standalone zero-import EffectCraft WASM plug-ins</li>
+              <li><span class="rm-check">✓</span> External Effect Helper (<code>effectcraft-helper-vampire.exe</code>)</li>
+              <li><span class="rm-check">✓</span> Dockable <code>VAMPIRE.jsx</code> ScriptUI panel</li>
+              <li><span class="rm-check">✓</span> 10 native Format-4 <code>.ecpreset</code> Effect Group presets</li>
+              <li><span class="rm-check">✓</span> VAMPIRE Studio with WebGL2 HDR &amp; WASM parity</li>
+              <li><span class="rm-check">✓</span> Automated GitHub Actions CI &amp; pre-release bundle</li>
+            </ul>
+          </div>
+          <div class="roadmap-col">
+            <h3 class="rm-next">Planned Next</h3>
+            <ul class="rm-list">
+              <li><span class="rm-dot">○</span> Native WebGPU (<code>WGSL</code>) compute backend with auto-selection</li>
+              <li><span class="rm-dot">○</span> Prebuilt macOS and Linux release packages</li>
+              <li><span class="rm-dot">○</span> Broader EffectCraft desktop GUI regression coverage</li>
+              <li><span class="rm-dot">○</span> Additional editable preset packs &amp; expression linking UI</li>
+              <li><span class="rm-dot">○</span> Promotion to stable <code>v1.0.0</code> release</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 & 11. GitHub Repository & Releases / Downloads -->
+    <section class="section" id="downloads">
+      <div class="container">
+        <div class="download-grid">
+          <div class="dl-card dl-primary reveal">
+            <span class="eyebrow">Release · Pre-Release</span>
+            <h2>Download VAMPIRE v0.1.0</h2>
+            <p>Includes all 54 compiled <code>vampire_*.wasm</code> plug-ins, <code>effectcraft-helper-vampire.exe</code>, <code>VAMPIRE.jsx</code>, 10 <code>.ecpreset</code> v4 presets, and full documentation.</p>
+            <div class="dl-meta mono">
+              <span>File: VAMPIRE-v0.1.0-effectcraft-plugins-win-x64-gnu.zip</span>
+              <span>Size: 1.48 MiB (1,552,488 bytes)</span>
+              <span class="sha">SHA-256: ca9a6cf95aa1ae2b61f7d7108e066aa24e03cf319cb352d937913b11c10c1436</span>
+            </div>
+            <div class="dl-actions">
+              <a class="btn btn-primary" href="https://github.com/Sxgor7/VAMPIRE/releases/download/v0.1.0/VAMPIRE-v0.1.0-effectcraft-plugins-win-x64-gnu.zip" target="_blank" rel="noopener noreferrer">Download Windows Bundle</a>
+              <a class="btn btn-secondary" href="https://github.com/Sxgor7/VAMPIRE/releases/tag/v0.1.0" target="_blank" rel="noopener noreferrer">Release Notes</a>
+            </div>
+          </div>
+
+          <div class="dl-card reveal">
+            <span class="eyebrow">Source Code</span>
+            <h2>Explore on GitHub</h2>
+            <p>Inspect the full Rust workspace, WebGL2 shaders, EffectCraft integrations, CI runs, and architecture documentation.</p>
+            <ul class="repo-links">
+              <li><a href="https://github.com/Sxgor7/VAMPIRE" target="_blank" rel="noopener noreferrer">Repository Home →</a></li>
+              <li><a href="https://github.com/Sxgor7/VAMPIRE/actions" target="_blank" rel="noopener noreferrer">GitHub Actions CI →</a></li>
+              <li><a href="https://github.com/Sxgor7/VAMPIRE/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">Changelog →</a></li>
+              <li><a href="https://github.com/Sxgor7/VAMPIRE/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contributing Guide →</a></li>
+              <li><a href="https://github.com/Sxgor7/VAMPIRE/issues" target="_blank" rel="noopener noreferrer">Issues &amp; Support →</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/branding/vampire-icon.png" alt="VAMPIRE" width="28" height="28" />
+        <div>
+          <strong>VAMPIRE</strong>
+          <p>Dual-licensed under <a href="https://github.com/Sxgor7/VAMPIRE/blob/main/LICENSE-MIT" target="_blank" rel="noopener noreferrer">MIT</a> or <a href="https://github.com/Sxgor7/VAMPIRE/blob/main/LICENSE-APACHE" target="_blank" rel="noopener noreferrer">Apache-2.0</a>. Original clean-room implementation for EffectCraft.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Sxgor7/VAMPIRE/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">Security</a>
+        <a href="https://github.com/Sxgor7/VAMPIRE/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener noreferrer">Code of Conduct</a>
+        <a href="https://github.com/Sxgor7/VAMPIRE/blob/main/SUPPORT.md" target="_blank" rel="noopener noreferrer">Support</a>
+        <a href="https://github.com/Sxgor7/VAMPIRE" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+    <div class="container footer-disclaimer">
+      No Boris FX or Sapphire trademarks, source code, presets, or copyrighted assets are included or affiliated with Project VAMPIRE.
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview" hidden>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close preview">×</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <script src="./effects-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
