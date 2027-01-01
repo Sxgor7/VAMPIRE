@@ -1,0 +1,86 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rust-test-and-wasm:
+    name: Rust Workspace Tests & WASM Build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust toolchain (stable + wasm32-unknown-unknown)
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - name: Cache Cargo registry and build artifacts
+        uses: Swatinem/rust-cache@v2
+
+      - name: Check workspace compilation
+        run: cargo check --workspace --all-targets
+
+      - name: Run 54-effect QA & unit tests (release)
+        run: cargo test --workspace --release
+
+      - name: Build native helper (release)
+        run: cargo build --release -p vampire-helper
+
+      - name: Build unified Studio WASM core
+        run: cargo build --release -p vampire-studio-wasm --target wasm32-unknown-unknown
+
+      - name: Verify all 54 EffectCraft WASM plugin crates build
+        working-directory: plugins/wasm
+        run: cargo build --release --target wasm32-unknown-unknown
+
+      - name: Verify plugin count
+        run: |
+          COUNT=$(find plugins/wasm/target/wasm32-unknown-unknown/release -maxdepth 1 -name 'vampire_*.wasm' | wc -l)
+          echo "Built $COUNT EffectCraft WASM plugins"
+          test "$COUNT" -eq 54
+
+  node-syntax-and-validation:
+    name: Node.js Studio & Tools Validation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Syntax check Studio & generator scripts
+        run: |
+          node --check studio/server.mjs
+          node --check studio/public/app.js
+          node --check studio/public/gpu_engine.js
+          node --check studio/public/gpu_shaders.js
+          node --check tools/generate_wasm_crates.mjs
+          node --check tools/generate_integrations.mjs
+
+      - name: Validate all 10 .ecpreset JSON files
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const path = require("node:path");
+            const dir = "presets/ecpresets";
+            const files = fs.readdirSync(dir).filter(f => f.endsWith(".ecpreset"));
+            if (files.length !== 10) throw new Error("Expected 10 .ecpreset files, got " + files.length);
+            for (const f of files) {
+              const j = JSON.parse(fs.readFileSync(path.join(dir, f), "utf8"));
+              if (j.effectcraftAnimationPreset !== 4) throw new Error(f + ": invalid format version");
+              if (!Array.isArray(j.effects) || j.effects.length === 0) throw new Error(f + ": empty effects array");
+            }
+            console.log("Validated " + files.length + " .ecpreset v4 files.");
+          '
