@@ -1,0 +1,406 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "threshold",
+          "name": "Threshold",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 2,
+            "min": 0,
+            "slider_max": 1.2,
+            "slider_min": 0
+          },
+          "uid": 1001,
+          "value": {
+            "t": "Scalar",
+            "v": 0.42
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "knee",
+          "name": "Soft Knee",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 1,
+            "min": 0.02,
+            "slider_max": 0.9,
+            "slider_min": 0.05
+          },
+          "uid": 1002,
+          "value": {
+            "t": "Scalar",
+            "v": 0.45
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "intensity",
+          "name": "Intensity",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 8,
+            "min": 0,
+            "slider_max": 4,
+            "slider_min": 0
+          },
+          "uid": 1003,
+          "value": {
+            "t": "Scalar",
+            "v": 1.4
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "radius",
+          "name": "Bloom Radius",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 300,
+            "min": 0,
+            "slider_max": 160,
+            "slider_min": 0
+          },
+          "uid": 1004,
+          "value": {
+            "t": "Scalar",
+            "v": 64
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "tint",
+          "name": "Tint Color",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 1005,
+          "value": {
+            "t": "Color",
+            "v": [
+              1,
+              0.88,
+              0.95,
+              1
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "warmth",
+          "name": "Warm/Cool Shift",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 1,
+            "min": -1,
+            "slider_max": 1,
+            "slider_min": -1
+          },
+          "uid": 1006,
+          "value": {
+            "t": "Scalar",
+            "v": 0.18
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "anamorphic",
+          "name": "Anamorphic Stretch",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 3,
+            "min": 0.25,
+            "slider_max": 2.5,
+            "slider_min": 0.5
+          },
+          "uid": 1007,
+          "value": {
+            "t": "Scalar",
+            "v": 1.25
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "affect_alpha",
+          "name": "Affect Alpha",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1008,
+          "value": {
+            "t": "Scalar",
+            "v": 100
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "mix",
+          "name": "Mix",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1009,
+          "value": {
+            "t": "Scalar",
+            "v": 100
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "enabled",
+          "name": "Enable Effect",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 1010,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "com.vampire.vfx.light.cinematic_bloom",
+        "kind": "Effect"
+      },
+      "match": "com.vampire.vfx.light.cinematic_bloom",
+      "name": "VAMPIRE Cinematic Bloom",
+      "uid": 1000
+    },
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "radius",
+          "name": "Diffusion Radius",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 200,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1012,
+          "value": {
+            "t": "Scalar",
+            "v": 18
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "threshold",
+          "name": "Highlight Bias",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 1.5,
+            "min": 0,
+            "slider_max": 1,
+            "slider_min": 0
+          },
+          "uid": 1013,
+          "value": {
+            "t": "Scalar",
+            "v": 0.2
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "warmth",
+          "name": "Warm Halation",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 1,
+            "min": -1,
+            "slider_max": 1,
+            "slider_min": -1
+          },
+          "uid": 1014,
+          "value": {
+            "t": "Scalar",
+            "v": 0.22
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "contrast_keep",
+          "name": "Contrast Preserve",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1015,
+          "value": {
+            "t": "Scalar",
+            "v": 55
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "mix",
+          "name": "Mix",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1016,
+          "value": {
+            "t": "Scalar",
+            "v": 28
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "enabled",
+          "name": "Enable Effect",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 1017,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "com.vampire.vfx.light.soft_light",
+        "kind": "Effect"
+      },
+      "match": "com.vampire.vfx.light.soft_light",
+      "name": "VAMPIRE Soft Light",
+      "uid": 1011
+    }
+  ],
+  "name": "Dreamy Bloom",
+  "properties": [],
+  "textAnimators": []
+}

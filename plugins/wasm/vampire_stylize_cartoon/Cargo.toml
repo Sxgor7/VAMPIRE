@@ -1,0 +1,13 @@
+[package]
+name = "vampire_stylize_cartoon"
+version = "1.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+vampire-effects = { path = "../../../crates/vampire-effects" }
+vampire-wasm-abi = { path = "../../../crates/vampire-wasm-abi" }

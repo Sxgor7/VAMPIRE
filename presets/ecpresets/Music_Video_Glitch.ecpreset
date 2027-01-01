@@ -1,0 +1,450 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "intensity",
+          "name": "Intensity",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1001,
+          "value": {
+            "t": "Scalar",
+            "v": 58
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "block_size",
+          "name": "Block Size",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 160,
+            "min": 4,
+            "slider_max": 96,
+            "slider_min": 8
+          },
+          "uid": 1002,
+          "value": {
+            "t": "Scalar",
+            "v": 24
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "slice_tears",
+          "name": "Slice Tears",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1003,
+          "value": {
+            "t": "Scalar",
+            "v": 65
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "rgb_shift",
+          "name": "RGB Shift",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1004,
+          "value": {
+            "t": "Scalar",
+            "v": 48
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "color_corrupt",
+          "name": "Color Corruption",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1005,
+          "value": {
+            "t": "Scalar",
+            "v": 25
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "temporal_stutter",
+          "name": "Temporal Stutter",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1006,
+          "value": {
+            "t": "Scalar",
+            "v": 35
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "speed",
+          "name": "Animation Speed",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 30,
+            "min": 0,
+            "slider_max": 15,
+            "slider_min": 0
+          },
+          "uid": 1007,
+          "value": {
+            "t": "Scalar",
+            "v": 6
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "seed",
+          "name": "Random Seed",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 10000,
+            "min": 0,
+            "slider_max": 5000,
+            "slider_min": 0
+          },
+          "uid": 1008,
+          "value": {
+            "t": "Scalar",
+            "v": 1337
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "mix",
+          "name": "Mix",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1009,
+          "value": {
+            "t": "Scalar",
+            "v": 100
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "enabled",
+          "name": "Enable Effect",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 1010,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "com.vampire.vfx.stylize.glitch",
+        "kind": "Effect"
+      },
+      "match": "com.vampire.vfx.stylize.glitch",
+      "name": "VAMPIRE Glitch",
+      "uid": 1000
+    },
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "amount",
+          "name": "Split Distance",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 200,
+            "min": 0,
+            "slider_max": 80,
+            "slider_min": 0
+          },
+          "uid": 1012,
+          "value": {
+            "t": "Scalar",
+            "v": 14
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "angle",
+          "name": "Angle",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 1013,
+          "value": {
+            "t": "Scalar",
+            "v": 12
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "red_scale",
+          "name": "Red Offset Scale",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 2,
+            "min": -2,
+            "slider_max": 1.5,
+            "slider_min": -1.5
+          },
+          "uid": 1014,
+          "value": {
+            "t": "Scalar",
+            "v": 1
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "green_scale",
+          "name": "Green Offset Scale",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 2,
+            "min": -2,
+            "slider_max": 1.5,
+            "slider_min": -1.5
+          },
+          "uid": 1015,
+          "value": {
+            "t": "Scalar",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "blue_scale",
+          "name": "Blue Offset Scale",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 2,
+            "min": -2,
+            "slider_max": 1.5,
+            "slider_min": -1.5
+          },
+          "uid": 1016,
+          "value": {
+            "t": "Scalar",
+            "v": -1
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "edge_mode",
+          "name": "Edge Mode",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Clamp",
+              "Transparent",
+              "Mirror",
+              "Repeat"
+            ]
+          },
+          "uid": 1017,
+          "value": {
+            "t": "Enum",
+            "v": 2
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "mix",
+          "name": "Mix",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1018,
+          "value": {
+            "t": "Scalar",
+            "v": 100
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "enabled",
+          "name": "Enable Effect",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 1019,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "com.vampire.vfx.stylize.rgb_split",
+        "kind": "Effect"
+      },
+      "match": "com.vampire.vfx.stylize.rgb_split",
+      "name": "VAMPIRE RGB Split",
+      "uid": 1011
+    }
+  ],
+  "name": "Music Video Glitch",
+  "properties": [],
+  "textAnimators": []
+}

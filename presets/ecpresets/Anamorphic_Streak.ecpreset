@@ -1,0 +1,476 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "threshold",
+          "name": "Threshold",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 2,
+            "min": 0,
+            "slider_max": 1.2,
+            "slider_min": 0
+          },
+          "uid": 1001,
+          "value": {
+            "t": "Scalar",
+            "v": 0.65
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "length",
+          "name": "Streak Length",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 400,
+            "min": 0,
+            "slider_max": 220,
+            "slider_min": 0
+          },
+          "uid": 1002,
+          "value": {
+            "t": "Scalar",
+            "v": 95
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "angle",
+          "name": "Angle",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Angle"
+          },
+          "uid": 1003,
+          "value": {
+            "t": "Scalar",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "intensity",
+          "name": "Intensity",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 10,
+            "min": 0,
+            "slider_max": 5,
+            "slider_min": 0
+          },
+          "uid": 1004,
+          "value": {
+            "t": "Scalar",
+            "v": 2.1
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "color",
+          "name": "Streak Tint",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 1005,
+          "value": {
+            "t": "Color",
+            "v": [
+              0.38,
+              0.72,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "chroma_spread",
+          "name": "Chromatic Spread",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 2,
+            "min": 0,
+            "slider_max": 1.5,
+            "slider_min": 0
+          },
+          "uid": 1006,
+          "value": {
+            "t": "Scalar",
+            "v": 0.35
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "blend_mode",
+          "name": "Blend Mode",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Normal",
+              "Screen",
+              "Add",
+              "Multiply",
+              "Lighten",
+              "Soft Light",
+              "Overlay",
+              "Color Dodge"
+            ]
+          },
+          "uid": 1007,
+          "value": {
+            "t": "Enum",
+            "v": 1
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "affect_alpha",
+          "name": "Affect Alpha",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1008,
+          "value": {
+            "t": "Scalar",
+            "v": 100
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "mix",
+          "name": "Mix",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1009,
+          "value": {
+            "t": "Scalar",
+            "v": 100
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "enabled",
+          "name": "Enable Effect",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 1010,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "com.vampire.vfx.light.streaks",
+        "kind": "Effect"
+      },
+      "match": "com.vampire.vfx.light.streaks",
+      "name": "VAMPIRE Streaks",
+      "uid": 1000
+    },
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "amount",
+          "name": "Amount",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": -100,
+            "slider_max": 100,
+            "slider_min": -50
+          },
+          "uid": 1012,
+          "value": {
+            "t": "Scalar",
+            "v": 38
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "radius",
+          "name": "Radius",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 2,
+            "min": 0.1,
+            "slider_max": 1.5,
+            "slider_min": 0.2
+          },
+          "uid": 1013,
+          "value": {
+            "t": "Scalar",
+            "v": 0.82
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "softness",
+          "name": "Softness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 1.5,
+            "min": 0.05,
+            "slider_max": 1.2,
+            "slider_min": 0.05
+          },
+          "uid": 1014,
+          "value": {
+            "t": "Scalar",
+            "v": 0.55
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "roundness",
+          "name": "Roundness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 1,
+            "min": 0,
+            "slider_max": 1,
+            "slider_min": 0
+          },
+          "uid": 1015,
+          "value": {
+            "t": "Scalar",
+            "v": 0.75
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "center",
+          "name": "Center",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": true,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Point"
+          },
+          "uid": 1016,
+          "value": {
+            "t": "Vec2",
+            "v": [
+              960,
+              540
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "tint",
+          "name": "Vignette Color",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 1017,
+          "value": {
+            "t": "Color",
+            "v": [
+              0.02,
+              0.01,
+              0.04,
+              1
+            ]
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "mode",
+          "name": "Blend Mode",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Normal / Tint",
+              "Multiply",
+              "Soft Light"
+            ]
+          },
+          "uid": 1018,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "mix",
+          "name": "Mix",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1019,
+          "value": {
+            "t": "Scalar",
+            "v": 100
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "enabled",
+          "name": "Enable Effect",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 1020,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "com.vampire.vfx.cinematic.vignette",
+        "kind": "Effect"
+      },
+      "match": "com.vampire.vfx.cinematic.vignette",
+      "name": "VAMPIRE Cinematic Vignette",
+      "uid": 1011
+    }
+  ],
+  "name": "Anamorphic Streak",
+  "properties": [],
+  "textAnimators": []
+}

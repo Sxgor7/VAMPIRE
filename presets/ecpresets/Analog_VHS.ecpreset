@@ -1,0 +1,358 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "tracking_error",
+          "name": "Tracking Jitter",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1001,
+          "value": {
+            "t": "Scalar",
+            "v": 45
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "tape_noise",
+          "name": "Tape Snow & Streaks",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1002,
+          "value": {
+            "t": "Scalar",
+            "v": 35
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "chroma_bleed",
+          "name": "Chroma Smear",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1003,
+          "value": {
+            "t": "Scalar",
+            "v": 55
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "scanlines",
+          "name": "Scanlines",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1004,
+          "value": {
+            "t": "Scalar",
+            "v": 45
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "head_switch",
+          "name": "Head-Switching Bar",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1005,
+          "value": {
+            "t": "Scalar",
+            "v": 65
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "speed",
+          "name": "Tape Flutter Speed",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 60,
+            "min": 0,
+            "slider_max": 30,
+            "slider_min": 0
+          },
+          "uid": 1006,
+          "value": {
+            "t": "Scalar",
+            "v": 12
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "seed",
+          "name": "Seed",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 10000,
+            "min": 0,
+            "slider_max": 3000,
+            "slider_min": 0
+          },
+          "uid": 1007,
+          "value": {
+            "t": "Scalar",
+            "v": 1994
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "mix",
+          "name": "Mix",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1008,
+          "value": {
+            "t": "Scalar",
+            "v": 100
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "enabled",
+          "name": "Enable Effect",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 1009,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "com.vampire.vfx.stylize.vhs",
+        "kind": "Effect"
+      },
+      "match": "com.vampire.vfx.stylize.vhs",
+      "name": "VAMPIRE VHS",
+      "uid": 1000
+    },
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "distance",
+          "name": "Bleed Distance (px)",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 80,
+            "min": 0,
+            "slider_max": 40,
+            "slider_min": 0
+          },
+          "uid": 1011,
+          "value": {
+            "t": "Scalar",
+            "v": 10
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "chroma_shift",
+          "name": "Chroma Offset (px)",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 30,
+            "min": -30,
+            "slider_max": 15,
+            "slider_min": -15
+          },
+          "uid": 1012,
+          "value": {
+            "t": "Scalar",
+            "v": 2
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "strength",
+          "name": "Bleed Strength",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 2.5,
+            "min": 0,
+            "slider_max": 2,
+            "slider_min": 0
+          },
+          "uid": 1013,
+          "value": {
+            "t": "Scalar",
+            "v": 1.15
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "mix",
+          "name": "Mix",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1014,
+          "value": {
+            "t": "Scalar",
+            "v": 50
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "enabled",
+          "name": "Enable Effect",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 1015,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "com.vampire.vfx.cinematic.color_bleed",
+        "kind": "Effect"
+      },
+      "match": "com.vampire.vfx.cinematic.color_bleed",
+      "name": "VAMPIRE Color Bleed",
+      "uid": 1010
+    }
+  ],
+  "name": "Analog VHS",
+  "properties": [],
+  "textAnimators": []
+}

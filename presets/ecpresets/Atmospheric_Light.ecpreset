@@ -1,0 +1,479 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "center",
+          "name": "Ray Source",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": true,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Point"
+          },
+          "uid": 1001,
+          "value": {
+            "t": "Vec2",
+            "v": [
+              672,
+              324
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "threshold",
+          "name": "Threshold",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 2,
+            "min": 0,
+            "slider_max": 1.2,
+            "slider_min": 0
+          },
+          "uid": 1002,
+          "value": {
+            "t": "Scalar",
+            "v": 0.52
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "length",
+          "name": "Ray Length (%)",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1003,
+          "value": {
+            "t": "Scalar",
+            "v": 68
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "brightness",
+          "name": "Brightness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 8,
+            "min": 0,
+            "slider_max": 4,
+            "slider_min": 0
+          },
+          "uid": 1004,
+          "value": {
+            "t": "Scalar",
+            "v": 1.55
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "decay",
+          "name": "Decay",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 3,
+            "kind": "Slider",
+            "max": 0.99,
+            "min": 0.5,
+            "slider_max": 0.99,
+            "slider_min": 0.7
+          },
+          "uid": 1005,
+          "value": {
+            "t": "Scalar",
+            "v": 0.92
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "samples",
+          "name": "Quality Samples",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 48,
+            "min": 8,
+            "slider_max": 40,
+            "slider_min": 12
+          },
+          "uid": 1006,
+          "value": {
+            "t": "Scalar",
+            "v": 24
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "color",
+          "name": "Ray Color",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 1007,
+          "value": {
+            "t": "Color",
+            "v": [
+              1,
+              0.94,
+              0.84,
+              1
+            ]
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "blend_mode",
+          "name": "Blend Mode",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Normal",
+              "Screen",
+              "Add",
+              "Multiply",
+              "Lighten",
+              "Soft Light",
+              "Overlay",
+              "Color Dodge"
+            ]
+          },
+          "uid": 1008,
+          "value": {
+            "t": "Enum",
+            "v": 1
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "affect_alpha",
+          "name": "Affect Alpha",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1009,
+          "value": {
+            "t": "Scalar",
+            "v": 100
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "mix",
+          "name": "Mix",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1010,
+          "value": {
+            "t": "Scalar",
+            "v": 100
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "enabled",
+          "name": "Enable Effect",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 1011,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "com.vampire.vfx.light.light_rays",
+        "kind": "Effect"
+      },
+      "match": "com.vampire.vfx.light.light_rays",
+      "name": "VAMPIRE Light Rays",
+      "uid": 1000
+    },
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "density",
+          "name": "Haze Density (%)",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1013,
+          "value": {
+            "t": "Scalar",
+            "v": 36
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "haze_color",
+          "name": "Haze Color",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 1014,
+          "value": {
+            "t": "Color",
+            "v": [
+              0.62,
+              0.72,
+              0.88,
+              1
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "light_pos",
+          "name": "Sun / Scatter Source",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": true,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Point"
+          },
+          "uid": 1015,
+          "value": {
+            "t": "Vec2",
+            "v": [
+              672,
+              237.6
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "scatter",
+          "name": "Mie Forward Scatter",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 2,
+            "min": 0,
+            "slider_max": 1.5,
+            "slider_min": 0
+          },
+          "uid": 1016,
+          "value": {
+            "t": "Scalar",
+            "v": 0.55
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "height_falloff",
+          "name": "Ground Mist Falloff",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 1,
+            "min": -1,
+            "slider_max": 1,
+            "slider_min": -1
+          },
+          "uid": 1017,
+          "value": {
+            "t": "Scalar",
+            "v": 0.45
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "wisp_noise",
+          "name": "Mist Wisps (%)",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1018,
+          "value": {
+            "t": "Scalar",
+            "v": 28
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "mix",
+          "name": "Mix",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1019,
+          "value": {
+            "t": "Scalar",
+            "v": 100
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "enabled",
+          "name": "Enable Effect",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 1020,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "com.vampire.vfx.cinematic.atmospheric_haze",
+        "kind": "Effect"
+      },
+      "match": "com.vampire.vfx.cinematic.atmospheric_haze",
+      "name": "VAMPIRE Atmospheric Haze",
+      "uid": 1012
+    }
+  ],
+  "name": "Atmospheric Light",
+  "properties": [],
+  "textAnimators": []
+}

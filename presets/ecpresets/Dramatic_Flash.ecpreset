@@ -1,0 +1,232 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "progress",
+          "name": "Progress (%)",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1001,
+          "value": {
+            "t": "Scalar",
+            "v": 50
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "speed",
+          "name": "Flash Speed",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 5,
+            "min": 0.4,
+            "slider_max": 4,
+            "slider_min": 0.5
+          },
+          "uid": 1002,
+          "value": {
+            "t": "Scalar",
+            "v": 1.5
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "peak_brightness",
+          "name": "Peak Brightness",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 10,
+            "min": 0,
+            "slider_max": 6,
+            "slider_min": 0
+          },
+          "uid": 1003,
+          "value": {
+            "t": "Scalar",
+            "v": 3.2
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "glow_radius",
+          "name": "Glow Radius",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 250,
+            "min": 0,
+            "slider_max": 150,
+            "slider_min": 0
+          },
+          "uid": 1004,
+          "value": {
+            "t": "Scalar",
+            "v": 55
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "flash_color",
+          "name": "Flash Color",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 1005,
+          "value": {
+            "t": "Color",
+            "v": [
+              1,
+              0.94,
+              0.88,
+              1
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "slow_in",
+          "name": "Slow In",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 0.95,
+            "min": 0,
+            "slider_max": 0.9,
+            "slider_min": 0
+          },
+          "uid": 1006,
+          "value": {
+            "t": "Scalar",
+            "v": 0.25
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "slow_out",
+          "name": "Slow Out",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 0.95,
+            "min": 0,
+            "slider_max": 0.9,
+            "slider_min": 0
+          },
+          "uid": 1007,
+          "value": {
+            "t": "Scalar",
+            "v": 0.25
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "mode",
+          "name": "Transition Mode",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Pulse Over Layer",
+              "Fade Out (To Alpha)",
+              "Fade In (From Alpha)",
+              "Cross-Clip (Incoming / Next Frame)"
+            ]
+          },
+          "uid": 1008,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "enabled",
+          "name": "Enable Effect",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 1009,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "com.vampire.vfx.transition.flash",
+        "kind": "Effect"
+      },
+      "match": "com.vampire.vfx.transition.flash",
+      "name": "VAMPIRE Flash Transition",
+      "uid": 1000
+    }
+  ],
+  "name": "Dramatic Flash",
+  "properties": [],
+  "textAnimators": []
+}

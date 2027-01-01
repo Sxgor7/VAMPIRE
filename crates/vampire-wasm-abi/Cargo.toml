@@ -1,0 +1,10 @@
+[package]
+name = "vampire-wasm-abi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+vampire-core = { path = "../vampire-core" }
+vampire-params = { path = "../vampire-params" }
+vampire-effects = { path = "../vampire-effects" }

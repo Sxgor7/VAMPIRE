@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VAMPIRE — Professional VFX Suite</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="vampire-app" class="app-shell">
+    <!-- 8. Top Telemetry & Command Bar -->
+    <header class="topbar panel-surface">
+      <div class="brand-lockup">
+        <div class="brand-sigil" aria-hidden="true"></div>
+        <div class="brand-text">
+          <span class="brand-title">VAMPIRE</span>
+          <span class="brand-sub">VFX COMPOSITING SUITE v1.0</span>
+        </div>
+      </div>
+
+      <div class="top-controls">
+        <div class="segmented" role="group" aria-label="Render Engine Backend">
+          <button id="btn-engine-gpu" class="seg-btn active" data-engine="gpu">GPU WebGL2 HDR</button>
+          <button id="btn-engine-cpu" class="seg-btn" data-engine="cpu">CPU WASM Parity</button>
+        </div>
+
+        <label class="field-inline">
+          <span>Source</span>
+          <select id="sel-plate">
+            <option value="neon_street">Neon Alleyway (HDR)</option>
+            <option value="city_bokeh">Anamorphic Skyline</option>
+            <option value="portrait_key">Studio Portrait Key</option>
+            <option value="alpha_target">Transparent Matte + Core</option>
+          </select>
+        </label>
+
+        <label class="field-inline">
+          <span>B-Clip</span>
+          <select id="sel-plate-b">
+            <option value="city_bokeh">Anamorphic Skyline</option>
+            <option value="neon_street">Neon Alleyway (HDR)</option>
+            <option value="portrait_key">Studio Portrait Key</option>
+          </select>
+        </label>
+
+        <label class="field-inline">
+          <span>Res</span>
+          <select id="sel-resolution">
+            <option value="960x540" selected>960x540 (16:9)</option>
+            <option value="640x360">640x360 (Draft)</option>
+            <option value="1280x720">1280x720 (HD)</option>
+            <option value="360x640">360x640 (9:16)</option>
+            <option value="512x512">512x512 (1:1)</option>
+          </select>
+        </label>
+
+        <label class="btn btn-subtle upload-btn">
+          Import Image
+          <input id="file-upload" type="file" accept="image/*" hidden />
+        </label>
+
+        <button id="btn-export-png" class="btn btn-violet">Export Frame</button>
+      </div>
+
+      <!-- GPU / Render Status Readout -->
+      <div class="telemetry-strip" id="gpu-status-bar">
+        <div class="tele-item">
+          <span class="tele-k">BACKEND</span>
+          <span class="tele-v accent-ok" id="stat-backend">INIT...</span>
+        </div>
+        <div class="tele-item">
+          <span class="tele-k">ADAPTER</span>
+          <span class="tele-v" id="stat-adapter">Probing GPU...</span>
+        </div>
+        <div class="tele-item">
+          <span class="tele-k">RENDER</span>
+          <span class="tele-v mono" id="stat-ms">0.0 ms</span>
+        </div>
+        <div class="tele-item">
+          <span class="tele-k">EFFECTCRAFT</span>
+          <span class="tele-v" id="stat-ec">Checking...</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main 3-Column Workstation Grid -->
+    <main class="workstation-grid">
+      <!-- LEFT COLUMN: 1. Effect Browser + 2. Search/Filters + 5. Preset Browser -->
+      <aside class="col-left">
+        <section class="panel panel-browser">
+          <div class="panel-header">
+            <h2>Effect Browser</h2>
+            <span class="badge mono" id="browser-count">54</span>
+          </div>
+          <div class="browser-toolbar">
+            <input id="effect-search" type="search" placeholder="Search effects (e.g. glow, bokeh, glitch)..." autocomplete="off" />
+            <div id="category-tabs" class="category-chips"></div>
+          </div>
+          <div id="effect-list" class="scroll-list effect-list"></div>
+        </section>
+
+        <section class="panel panel-presets">
+          <div class="panel-header">
+            <h2>Presets</h2>
+            <button id="btn-save-preset" class="btn btn-xs btn-crimson">+ Save Stack</button>
+          </div>
+          <div id="preset-list" class="scroll-list preset-list"></div>
+        </section>
+      </aside>
+
+      <!-- CENTER COLUMN: 3. Preview Monitor + 6. Timeline / Keyframes -->
+      <section class="col-center">
+        <section class="panel panel-monitor">
+          <div class="panel-header monitor-bar">
+            <div class="monitor-left">
+              <h2>Preview Monitor</h2>
+              <span class="pill mono" id="mon-dim">960×540</span>
+              <span class="pill pill-accent mono" id="mon-fps">0 fps</span>
+            </div>
+            <div class="monitor-actions">
+              <button id="btn-split-toggle" class="btn btn-xs active" title="Toggle Before/After Wipe">Split Compare</button>
+              <button id="btn-alpha-grid" class="btn btn-xs" title="Show Checkerboard Behind Transparent Alpha">Alpha Grid</button>
+              <button id="btn-bypass-all" class="btn btn-xs" title="Temporarily Bypass Entire Stack">Bypass Fx</button>
+              <select id="sel-zoom" class="sel-xs">
+                <option value="fit" selected>Fit</option>
+                <option value="1">100%</option>
+                <option value="1.5">150%</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="viewport-wrap" id="viewport-wrap">
+            <div class="canvas-stage" id="canvas-stage">
+              <canvas id="preview-canvas" width="960" height="540"></canvas>
+              <div id="split-divider" class="split-divider" title="Drag to compare Original vs Graded">
+                <div class="split-knob">◀▶</div>
+                <span class="split-tag split-orig">ORIG</span>
+                <span class="split-tag split-fx">VAMPIRE</span>
+              </div>
+              <div id="point-reticle" class="point-reticle hidden"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel panel-timeline">
+          <div class="panel-header timeline-bar">
+            <div class="transport-group">
+              <button id="btn-prev-frame" class="btn btn-xs" title="Previous Frame">◀|</button>
+              <button id="btn-play" class="btn btn-xs btn-crimson">▶ Play</button>
+              <button id="btn-next-frame" class="btn btn-xs" title="Next Frame">|▶</button>
+              <span class="timecode mono" id="timecode-readout">0.00s · F000</span>
+            </div>
+            <div class="interp-group">
+              <label class="field-inline">
+                <span>Interpolation</span>
+                <select id="sel-interp" class="sel-xs">
+                  <option value="linear">Linear</option>
+                  <option value="ease_in_out" selected>Ease In / Out</option>
+                  <option value="bezier">Smooth Bezier</option>
+                  <option value="hold">Hold Step</option>
+                </select>
+              </label>
+              <button id="btn-clear-kfs" class="btn btn-xs btn-subtle">Clear Effect Keys</button>
+            </div>
+          </div>
+
+          <div class="timeline-ruler-wrap" id="timeline-ruler-wrap">
+            <input id="timeline-scrubber" type="range" min="0" max="5" step="0.01" value="0" />
+            <div id="keyframe-lanes" class="keyframe-lanes"></div>
+          </div>
+        </section>
+      </section>
+
+      <!-- RIGHT COLUMN: 7. Effect Stack + 4. Parameter Inspector -->
+      <aside class="col-right">
+        <section class="panel panel-stack">
+          <div class="panel-header">
+            <h2>Effect Stack</h2>
+            <div class="stack-header-actions">
+              <button id="btn-ec-export" class="btn btn-xs btn-violet" title="Export Current Stack as EffectCraft .ecpreset">Export .ecpreset</button>
+              <button id="btn-clear-stack" class="btn btn-xs btn-subtle">Clear</button>
+            </div>
+          </div>
+          <div id="effect-stack" class="scroll-list stack-list"></div>
+        </section>
+
+        <section class="panel panel-inspector">
+          <div class="panel-header">
+            <h2 id="inspector-title">Parameter Inspector</h2>
+            <button id="btn-reset-effect" class="btn btn-xs btn-subtle" disabled>Reset All</button>
+          </div>
+          <div id="param-inspector" class="scroll-list inspector-body"></div>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

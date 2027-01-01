@@ -1,0 +1,15 @@
+[package]
+name = "vampire-studio-wasm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "vampire_studio_core"
+crate-type = ["cdylib"]
+
+[dependencies]
+vampire-core = { path = "../vampire-core" }
+vampire-effects = { path = "../vampire-effects" }
+vampire-presets = { path = "../vampire-presets" }
+serde_json = "1.0"

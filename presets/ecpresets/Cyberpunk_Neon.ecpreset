@@ -1,0 +1,506 @@
+{
+  "effectcraftAnimationPreset": 4,
+  "effects": [
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "threshold",
+          "name": "Threshold",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 2,
+            "min": 0,
+            "slider_max": 1.2,
+            "slider_min": 0
+          },
+          "uid": 1001,
+          "value": {
+            "t": "Scalar",
+            "v": 0.45
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "intensity",
+          "name": "Intensity",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 10,
+            "min": 0,
+            "slider_max": 5,
+            "slider_min": 0
+          },
+          "uid": 1002,
+          "value": {
+            "t": "Scalar",
+            "v": 2.2
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "radius",
+          "name": "Outer Radius",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 250,
+            "min": 0,
+            "slider_max": 120,
+            "slider_min": 0
+          },
+          "uid": 1003,
+          "value": {
+            "t": "Scalar",
+            "v": 42
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "edge_boost",
+          "name": "Edge Neon Boost",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 4,
+            "min": 0,
+            "slider_max": 3,
+            "slider_min": 0
+          },
+          "uid": 1004,
+          "value": {
+            "t": "Scalar",
+            "v": 1.2
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "primary_color",
+          "name": "Core Neon Color",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 1005,
+          "value": {
+            "t": "Color",
+            "v": [
+              1,
+              0.12,
+              0.55,
+              1
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "fringe_color",
+          "name": "Outer Fringe Color",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Color"
+          },
+          "uid": 1006,
+          "value": {
+            "t": "Color",
+            "v": [
+              0.18,
+              0.82,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "saturation",
+          "name": "Saturation",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 3,
+            "min": 0,
+            "slider_max": 2,
+            "slider_min": 0
+          },
+          "uid": 1007,
+          "value": {
+            "t": "Scalar",
+            "v": 1.4
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "blend_mode",
+          "name": "Blend Mode",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Normal",
+              "Screen",
+              "Add",
+              "Multiply",
+              "Lighten",
+              "Soft Light",
+              "Overlay",
+              "Color Dodge"
+            ]
+          },
+          "uid": 1008,
+          "value": {
+            "t": "Enum",
+            "v": 2
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "affect_alpha",
+          "name": "Affect Alpha",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1009,
+          "value": {
+            "t": "Scalar",
+            "v": 100
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "mix",
+          "name": "Mix",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1010,
+          "value": {
+            "t": "Scalar",
+            "v": 100
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "enabled",
+          "name": "Enable Effect",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 1011,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "com.vampire.vfx.light.neon_glow",
+        "kind": "Effect"
+      },
+      "match": "com.vampire.vfx.light.neon_glow",
+      "name": "VAMPIRE Neon Glow",
+      "uid": 1000
+    },
+    {
+      "children": [
+        {
+          "hold_only": false,
+          "match": "radial_amount",
+          "name": "Radial Amount",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 150,
+            "min": -150,
+            "slider_max": 60,
+            "slider_min": -60
+          },
+          "uid": 1013,
+          "value": {
+            "t": "Scalar",
+            "v": 12
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "lateral_x",
+          "name": "Lateral Shift X",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": -100,
+            "slider_max": 40,
+            "slider_min": -40
+          },
+          "uid": 1014,
+          "value": {
+            "t": "Scalar",
+            "v": 2
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "lateral_y",
+          "name": "Lateral Shift Y",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": -100,
+            "slider_max": 40,
+            "slider_min": -40
+          },
+          "uid": 1015,
+          "value": {
+            "t": "Scalar",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "center",
+          "name": "Optical Center",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": true,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Point"
+          },
+          "uid": 1016,
+          "value": {
+            "t": "Vec2",
+            "v": [
+              960,
+              540
+            ]
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "falloff",
+          "name": "Edge Falloff",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 2,
+            "kind": "Slider",
+            "max": 4,
+            "min": 0.4,
+            "slider_max": 3,
+            "slider_min": 0.5
+          },
+          "uid": 1017,
+          "value": {
+            "t": "Scalar",
+            "v": 1.6
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "samples",
+          "name": "Spectral Samples",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 0,
+            "kind": "Slider",
+            "max": 11,
+            "min": 3,
+            "slider_max": 9,
+            "slider_min": 3
+          },
+          "uid": 1018,
+          "value": {
+            "t": "Scalar",
+            "v": 5
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "edge_mode",
+          "name": "Edge Mode",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Popup",
+            "options": [
+              "Clamp",
+              "Transparent",
+              "Mirror",
+              "Repeat"
+            ]
+          },
+          "uid": 1019,
+          "value": {
+            "t": "Enum",
+            "v": 0
+          }
+        },
+        {
+          "hold_only": false,
+          "match": "mix",
+          "name": "Mix",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "decimals": 1,
+            "kind": "Slider",
+            "max": 100,
+            "min": 0,
+            "slider_max": 100,
+            "slider_min": 0
+          },
+          "uid": 1020,
+          "value": {
+            "t": "Scalar",
+            "v": 75
+          }
+        },
+        {
+          "hold_only": true,
+          "match": "enabled",
+          "name": "Enable Effect",
+          "node": "Prop",
+          "shown_dims": 0,
+          "spatial": false,
+          "static_only": false,
+          "three_d_only": false,
+          "two_d_only": false,
+          "ui": {
+            "kind": "Checkbox"
+          },
+          "uid": 1021,
+          "value": {
+            "t": "Bool",
+            "v": true
+          }
+        }
+      ],
+      "enabled": true,
+      "kind": {
+        "effect": "com.vampire.vfx.distort.chromatic_aberration",
+        "kind": "Effect"
+      },
+      "match": "com.vampire.vfx.distort.chromatic_aberration",
+      "name": "VAMPIRE Chromatic Aberration",
+      "uid": 1012
+    }
+  ],
+  "name": "Cyberpunk Neon",
+  "properties": [],
+  "textAnimators": []
+}

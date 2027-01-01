@@ -1,0 +1,6 @@
+/target/
+/plugins/wasm/target/
+/tests/phase9_out/
+/tests/milestone1_out/
+*.log
+*.tmp

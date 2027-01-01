@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/vampire-core",
+    "crates/vampire-params",
+    "crates/vampire-anim",
+    "crates/vampire-presets",
+    "crates/vampire-effects",
+    "crates/vampire-wasm-abi",
+    "crates/vampire-helper",
+    "crates/vampire-studio-wasm",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[profile.release]
+opt-level = "s"
+lto = true
+panic = "abort"
+strip = "symbols"
